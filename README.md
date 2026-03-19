@@ -1,0 +1,2 @@
+# empowerment_infographic
+エンパワメント
